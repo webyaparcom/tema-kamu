@@ -1485,7 +1485,15 @@
         "kabuk": "var(--mx-site-primary, #0f766e)",
         "kabukText": "var(--mx-site-primary-contrast, #ffffff)",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #1c2430)"
+        "color": "var(--mx-site-text, #1c2430)",
+        "stil": "cta-butonlu",
+        "logo_acik": "logo-acik.svg",
+        "cta": {
+          "tr": "Görüşme talep et",
+          "en": "Request a meeting",
+          "ar": "اطلب اجتماعًا"
+        },
+        "cta_url": "teklif-al"
       },
       "data": [],
       "veri": {
@@ -1735,7 +1743,7 @@
       "name": "Değer Çevir Kart — ön yüz başlık, arka yüz açıklama",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1879,8 +1887,8 @@
       "name": "Zaman Yığın — yıl yıl üst üste binen sahne kartları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-text, #111318)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -1997,7 +2005,7 @@
       "name": "Ekip Bölüm Sekmesi — yan bölüm listesi + üye satırları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2881,7 +2889,7 @@
       "local": "body",
       "desing": {
         "img": "hukuk-buro-1.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Ekvit Ofis",
@@ -3131,7 +3139,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Dosyanız için görüşme talep edin; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Request a meeting about your file; we reply within two business days. No data is stored on this demo site.",
+          "ar": "اطلب اجتماعًا بخصوص ملفك؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420220102",
